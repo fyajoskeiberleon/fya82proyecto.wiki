@@ -1,12 +1,14 @@
 #Proyecto Pedagógico de aula El avión
 
-Hecho por: Joskeiber Eduardo león,
+Hecho por: 
 
-Deninn Gioel Calle Restrepo,
+*Joskeiber Eduardo león,
 
-Juan pablo González feria,
+*Deninn Gioel Calle Restrepo,
 
-Johan Santiago Benites villa.
+*Juan pablo González feria,
+
+*Johan Santiago Benites villa.
 
 Profesor: Juan Carlos Pérez P.
 
